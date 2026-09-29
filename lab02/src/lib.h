@@ -25,20 +25,20 @@
  * Тип тварини
  */
 enum animal_type {
-	PIG, /**< Свиня */
-	COW, /**< Корова */
-	DOG, /**< Собака */
-	CAT, /**< Кіт */
-	ANIMAL_TYPE_COUNT /**< Кількість тварин */
+  PIG,              /**< Свиня */
+  COW,              /**< Корова */
+  DOG,              /**< Собака */
+  CAT,              /**< Кіт */
+  ANIMAL_TYPE_COUNT /**< Кількість тварин */
 };
 
 /**
  * Структура «Тварина»
  */
 struct animal {
-	enum animal_type type; /**< тип тварини */
-	unsigned int height; /**< ріст тварини, см */
-	unsigned int weight; /**< маса тварини, грам */
+  enum animal_type type; /**< тип тварини */
+  unsigned int height;   /**< ріст тварини, см */
+  unsigned int weight;   /**< маса тварини, грам */
 };
 
 /**
