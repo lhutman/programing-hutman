@@ -1,0 +1,20 @@
+Script started on 2026-12-16 02:47:46+02:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="158" LINES="42"]
+[?2004h]0;mint@mint: ~/programing-hutman/lab08[01;32mmint@mint[00m:[01;34m~/programing-hutman/lab08[00m$ m[K./src/main
+[?2004l=== Демонстрація роботи функції ===
+
+123 -> one hundred twenty three
+4311 -> four thousand three hundred eleven
+Випадкове число 6223 -> six thousand two hundred twenty three
+
+Аргумент командного рядка не передано.
+Значення за замовчуванням 100 -> one hundred
+
+Введіть число від 0 до 9999 (або q для виходу): 14
+Результат: fourteen
+
+Введіть число від 0 до 9999 (або q для виходу): q
+Програму завершено.
+[?2004h]0;mint@mint: ~/programing-hutman/lab08[01;32mmint@mint[00m:[01;34m~/programing-hutman/lab08[00m$ exit
+[?2004lexit
+
+Script done on 2026-12-16 02:48:49+02:00 [COMMAND_EXIT_CODE="0"]

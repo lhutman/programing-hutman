@@ -17,3 +17,12 @@ doxygen:
 clean:
 	rm -f $(TARGET)
 	rm -rf dist
+
+.PHONY: check
+
+check:
+	clang-format --dry-run --Werror src/*.c
+	cppcheck --enable=all --inconclusive \
+	--error-exitcode=1 \
+	--suppress=missingIncludeSystem \
+	src/
